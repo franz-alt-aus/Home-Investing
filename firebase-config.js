@@ -17,8 +17,8 @@ const firebaseConfig = {
 
 /* 2) Chi può entrare. Deve coincidere con le regole di Firestore (file firestore.rules). */
 const accesso = {
-  modifica: ["franz.delfa@gmail.com"],   // registra, importa, chiude i mesi
-  lettura: ["giada1915@gmail.com"]       // vede tutto, non modifica
+  modifica: ["franz.delfa@gmail.com", "giada1915@gmail.com"],   // registrano, importano, chiudono i mesi
+  lettura: []                                                    // vede tutto, non modifica (nessuno, per ora)
 };
 
 /* Non toccare sotto questa riga */
